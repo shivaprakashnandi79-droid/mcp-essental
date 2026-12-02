@@ -1,1 +1,1 @@
-# mcp-essental
+# mcp-essentials
